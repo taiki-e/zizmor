@@ -79,7 +79,7 @@ tree-sitter-powershell.workspace = true
 yamlpath.workspace = true
 yamlpatch.workspace = true
 
-[target.'cfg(not(any(target_family = "windows", target_os = "openbsd")))'.dependencies]
+[target.'cfg(not(any(target_family = "windows", target_os = "openbsd", target_os = "netbsd", target_os = "illumos", target_os = "solaris")))'.dependencies]
 tikv-jemallocator.workspace = true
 
 [build-dependencies]

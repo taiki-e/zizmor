@@ -59,6 +59,9 @@ mod utils;
 #[cfg(all(
     not(target_family = "windows"),
     not(target_os = "openbsd"),
+    not(target_os = "netbsd"),
+    not(target_os = "illumos"),
+    not(target_os = "solaris"),
     any(
         target_arch = "x86_64",
         target_arch = "aarch64",
